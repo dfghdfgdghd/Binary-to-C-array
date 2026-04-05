@@ -1,4 +1,4 @@
--- Image to C by ValEasy
+# Image to C by ValEasy
 
 import sys
 input_file = input("file path : ")
